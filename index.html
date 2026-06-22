@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chroma — Pick a Color, Change the Vibe</title>
+    <meta
+      name="description"
+      content="A futuristic color studio. Choose a hue, transform the mood."
+    />
+
+    <!-- Google Font: Agbalumo (display) + Outfit (body/UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ AMBIENT BACKGROUND LAYERS ============ -->
+    <div class="aurora" aria-hidden="true">
+      <span class="aurora__blob aurora__blob--one"></span>
+      <span class="aurora__blob aurora__blob--two"></span>
+      <span class="aurora__blob aurora__blob--three"></span>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <div class="particles" aria-hidden="true">
+      <span class="particle p1"></span>
+      <span class="particle p2"></span>
+      <span class="particle p3"></span>
+      <span class="particle p4"></span>
+      <span class="particle p5"></span>
+      <span class="particle p6"></span>
+      <span class="particle p7"></span>
+      <span class="particle p8"></span>
+    </div>
+
+    <!-- ============ MAIN CONTENT ============ -->
+    <main class="stage">
+      <!-- Top floating badge -->
+      <div class="badge glass-pane">
+        <span class="badge__orb" aria-hidden="true">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 14 14"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle cx="7" cy="7" r="7" fill="url(#badgeGradient)" />
+            <defs>
+              <linearGradient
+                id="badgeGradient"
+                x1="0"
+                y1="0"
+                x2="14"
+                y2="14"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stop-color="#FF5F6D" />
+                <stop offset="50%" stop-color="#3CCFCF" />
+                <stop offset="100%" stop-color="#7C5CFF" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="badge__text">Chroma Studio &mdash; Live Color Engine</span>
+        <span class="badge__pulse" aria-hidden="true"></span>
+      </div>
+
+      <!-- Hero -->
+      <section class="hero">
+        <h1 class="hero__title">
+          <span class="hero__line">Pick a Color</span>
+          <span class="hero__line hero__line--vibe">
+            Change the <span class="vibe-word">Vibe</span>
+          </span>
+        </h1>
+
+        <p class="hero__subtitle">
+          Every shade carries its own atmosphere. Select a hue below and watch
+          the entire room shift &mdash; mood, light, and energy, recomposed in
+          an instant.
+        </p>
+      </section>
+
+      <!-- Color Palette -->
+      <section class="palette" aria-label="Color selection">
+        <div class="palette__grid">
+          <button class="swatch swatch--red" type="button" data-color="#FF4D5E">
+            <span class="swatch__ring" aria-hidden="true"></span>
+            <span class="swatch__core" aria-hidden="true"></span>
+            <span class="swatch__shine" aria-hidden="true"></span>
+            <span class="swatch__label">Red</span>
+          </button>
+
+          <button
+            class="swatch swatch--orange"
+            type="button"
+            data-color="#FF8A3D"
+          >
+            <span class="swatch__ring" aria-hidden="true"></span>
+            <span class="swatch__core" aria-hidden="true"></span>
+            <span class="swatch__shine" aria-hidden="true"></span>
+            <span class="swatch__label">Orange</span>
+          </button>
+
+          <button
+            class="swatch swatch--yellow"
+            type="button"
+            data-color="#FFD23F"
+          >
+            <span class="swatch__ring" aria-hidden="true"></span>
+            <span class="swatch__core" aria-hidden="true"></span>
+            <span class="swatch__shine" aria-hidden="true"></span>
+            <span class="swatch__label">Yellow</span>
+          </button>
+
+          <button
+            class="swatch swatch--green"
+            type="button"
+            data-color="#3DDC97"
+          >
+            <span class="swatch__ring" aria-hidden="true"></span>
+            <span class="swatch__core" aria-hidden="true"></span>
+            <span class="swatch__shine" aria-hidden="true"></span>
+            <span class="swatch__label">Green</span>
+          </button>
+
+          <button
+            class="swatch swatch--blue"
+            type="button"
+            data-color="#3DA9FF"
+          >
+            <span class="swatch__ring" aria-hidden="true"></span>
+            <span class="swatch__core" aria-hidden="true"></span>
+            <span class="swatch__shine" aria-hidden="true"></span>
+            <span class="swatch__label">Blue</span>
+          </button>
+
+          <button
+            class="swatch swatch--indigo"
+            type="button"
+            data-color="#6C63FF"
+          >
+            <span class="swatch__ring" aria-hidden="true"></span>
+            <span class="swatch__core" aria-hidden="true"></span>
+            <span class="swatch__shine" aria-hidden="true"></span>
+            <span class="swatch__label">Indigo</span>
+          </button>
+
+          <button
+            class="swatch swatch--violet"
+            type="button"
+            data-color="#B14EFF"
+          >
+            <span class="swatch__ring" aria-hidden="true"></span>
+            <span class="swatch__core" aria-hidden="true"></span>
+            <span class="swatch__shine" aria-hidden="true"></span>
+            <span class="swatch__label">Violet</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Bottom floating status card -->
+      <section class="status-panel glass-pane" aria-label="Status">
+        <span class="status-panel__icon" aria-hidden="true">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 18 18"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M9 1.5C9 1.5 13.5 6.2 13.5 10.2C13.5 12.85 11.49 15 9 15C6.51 15 4.5 12.85 4.5 10.2C4.5 6.2 9 1.5 9 1.5Z"
+              stroke="currentColor"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <div class="status-panel__text">
+          <span class="status-panel__title"
+            >Every color has its own energy.</span
+          >
+          <span class="status-panel__subtitle"
+            >Tap a swatch to feel the shift.</span
+          >
+        </div>
+        <span class="status-panel__indicator" aria-hidden="true"></span>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Tap any swatch to shift the mood of the page.</p>
+    </footer>
+
+    <script src="learn.js"></script>
+  </body>
+</html>
